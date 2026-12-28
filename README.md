@@ -1,6 +1,6 @@
-# ShopStream Backend 🛒💻
+# ShopStream Backend
 
-**ShopStream** is a modern e-commerce web application built with **Angular** and **Node.js**. The platform allows users to browse, search, and purchase products seamlessl, providing a smooth and responsive user experience.
+The API of ShopStream, a food-delivery platform. It was our team's final project in the MEAN Stack training at NTI.
 
 Key features include:
 *   User authentication & authorization
@@ -30,14 +30,9 @@ Key features include:
     npm install
     ```
 
-3.  **Environment Configuration:**
-    A `.env` file has been configured for you. Ensure the following variables are set (defaults provided):
-    ```env
-    PORT=3000
-    MONGO_URI=mongodb://localhost:27017/shopstream
-    JWT_REFRESH_SECRET=19781225
-    JWT_ACCESS_SECRET=19781225
-    ...
+3.  **Settings:** copy `Examples.env` to `.env` and fill in your own values. Use a long random text for each secret.
+    ```bash
+    cp Examples.env .env
     ```
 
 4.  **Start the Server:**
